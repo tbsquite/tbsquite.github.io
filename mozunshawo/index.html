@@ -1,0 +1,745 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>魔尊杀我前失忆啦_古风仙侠剧情_角色设定与阅读指南</title>
+<meta name="description" content="魔尊杀我前失忆啦是古风仙侠剧情主题，本页提供人物关系、设定解析、章节看点与读者评价，帮助读者了解魔尊杀我前失忆啦的剧情脉络与阅读顺序。">
+<meta name="keywords" content="魔尊杀我前失忆啦,古风仙侠,剧情解析,角色设定,阅读指南">
+<style>
+:root{
+  --ink:#1f2233;
+  --ink-2:#3a3f57;
+  --muted:#6b7189;
+  --paper:#f7f6fb;
+  --card:#ffffff;
+  --primary:#5b4bdb;
+  --primary-2:#8a6cf0;
+  --accent:#e2578f;
+  --accent-soft:#fde7f0;
+  --line:#e5e3f0;
+  --shadow:0 10px 30px rgba(40,36,90,.10);
+  --radius:18px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:
+    radial-gradient(1200px 600px at 10% -10%, #eee9ff 0%, transparent 60%),
+    radial-gradient(900px 500px at 100% 0%, #ffe9f2 0%, transparent 55%),
+    var(--paper);
+  line-height:1.8;
+  font-size:clamp(15px,.55vw + 13.5px,17px);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+ul{padding-left:1.1em}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+
+/* 顶部导航 */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.86);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{
+  display:flex;align-items:center;justify-content:space-between;
+  gap:1rem;padding:.75rem 0;
+}
+.logo{
+  font-weight:800;font-size:clamp(1rem,1.4vw,1.22rem);
+  letter-spacing:.02em;
+  display:flex;align-items:center;gap:.55rem;
+}
+.logo .mark{
+  width:34px;height:34px;border-radius:11px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--primary),var(--accent));
+  color:#fff;display:grid;place-items:center;font-size:.95rem;font-weight:800;
+  box-shadow:0 6px 16px rgba(91,75,219,.35);
+}
+.nav-links{
+  display:flex;gap:1.1rem;align-items:center;flex-wrap:wrap;
+  font-size:.94rem;color:var(--ink-2);
+}
+.nav-links a{
+  padding:.25rem .1rem;border-bottom:2px solid transparent;
+  transition:color .2s,border-color .2s;
+}
+.nav-links a:hover,.nav-links a:focus-visible{color:var(--primary);border-color:var(--primary);outline:none}
+.nav-toggle{
+  display:none;background:var(--card);border:1px solid var(--line);
+  border-radius:12px;padding:.5rem .7rem;font-size:.9rem;color:var(--ink);cursor:pointer;
+}
+.nav-toggle:focus-visible{outline:2px solid var(--primary);outline-offset:2px}
+
+/* Hero */
+.hero{padding:clamp(2.2rem,6vw,4.2rem) 0 2.6rem}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.4rem,4vw,3rem);align-items:center}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.5rem;
+  background:var(--accent-soft);color:#a3306a;
+  font-size:.8rem;font-weight:700;letter-spacing:.06em;
+  padding:.3rem .8rem;border-radius:999px;margin-bottom:1rem;
+}
+h1{
+  font-size:clamp(1.9rem,4.4vw,3rem);line-height:1.22;margin:0 0 1rem;
+  letter-spacing:.01em;
+}
+h1 .hl{
+  background:linear-gradient(120deg,var(--primary),var(--accent));
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+}
+.lead{color:var(--ink-2);font-size:clamp(1rem,1vw + .55rem,1.1rem);margin:0 0 1.4rem}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap;margin-bottom:1.4rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+  border-radius:999px;padding:.7rem 1.35rem;font-weight:700;font-size:.94rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn:focus-visible{outline:2px solid var(--primary);outline-offset:3px}
+.btn-primary{background:linear-gradient(120deg,var(--primary),var(--primary-2));color:#fff;box-shadow:0 10px 24px rgba(91,75,219,.30)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 14px 30px rgba(91,75,219,.38)}
+.btn-ghost{background:#fff;color:var(--ink);border-color:var(--line)}
+.btn-ghost:hover{border-color:var(--primary);color:var(--primary);transform:translateY(-2px)}
+.meta-row{display:flex;gap:1.4rem;flex-wrap:wrap;color:var(--muted);font-size:.86rem}
+.meta-row strong{color:var(--ink);display:block;font-size:1.15rem}
+.hero-visual{position:relative}
+.hero-visual img{
+  border-radius:26px;box-shadow:var(--shadow);
+  aspect-ratio:4/3;object-fit:cover;width:100%;
+}
+.float-chip{
+  position:absolute;left:-8px;bottom:18px;background:#fff;border-radius:14px;
+  padding:.6rem .9rem;box-shadow:var(--shadow);font-size:.82rem;font-weight:700;
+  display:flex;align-items:center;gap:.5rem;border:1px solid var(--line);
+}
+.float-chip .dot{width:9px;height:9px;border-radius:50%;background:var(--accent)}
+
+/* 通用 section */
+section{padding:clamp(2.2rem,5vw,3.6rem) 0}
+.sec-head{max-width:760px;margin-bottom:1.8rem}
+h2{font-size:clamp(1.4rem,2.4vw,1.95rem);line-height:1.35;margin:0 0 .7rem}
+h3{font-size:clamp(1.05rem,1.3vw,1.2rem);margin:0 0 .5rem;line-height:1.45}
+.sec-head p{color:var(--muted);margin:0}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;box-shadow:0 4px 18px rgba(40,36,90,.05);
+  transition:transform .2s,box-shadow .2s,border-color .2s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#d6d0f7}
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.2rem}
+.num-badge{
+  width:38px;height:38px;border-radius:12px;display:grid;place-items:center;
+  background:#efeaff;color:var(--primary);font-weight:800;margin-bottom:.8rem;
+}
+.tag{
+  display:inline-block;font-size:.76rem;font-weight:700;color:#7a3f97;
+  background:#f3e8fb;border-radius:999px;padding:.18rem .65rem;margin-right:.4rem;
+  margin-bottom:.4rem;
+}
+
+/* 剧情脉络 时间线 */
+.timeline{display:grid;gap:1rem}
+.tl-item{
+  display:grid;grid-template-columns:110px 1fr;gap:1rem;align-items:start;
+  background:#fff;border:1px solid var(--line);border-radius:16px;padding:1.15rem 1.3rem;
+  transition:border-color .2s,box-shadow .2s;
+}
+.tl-item:hover{border-color:#cfc6f5;box-shadow:var(--shadow)}
+.tl-no{font-weight:800;color:var(--primary);font-size:.92rem;letter-spacing:.04em}
+.tl-item p{margin:.35rem 0 0;color:var(--ink-2);font-size:.95rem}
+
+/* 人物 */
+.roles{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1.1rem}
+.role{overflow:hidden;padding:0}
+.role img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.role-body{padding:1.05rem 1.1rem 1.25rem}
+.role-body p{margin:.4rem 0 0;font-size:.92rem;color:var(--ink-2)}
+
+/* 筛选与文章列表 */
+.filters{display:flex;gap:.6rem;flex-wrap:wrap;margin-bottom:1.4rem}
+.chip{
+  background:#fff;border:1px solid var(--line);border-radius:999px;
+  padding:.4rem 1rem;font-size:.86rem;font-weight:700;color:var(--ink-2);cursor:pointer;
+  transition:.2s;
+}
+.chip:hover{border-color:var(--primary);color:var(--primary)}
+.chip[aria-pressed="true"]{background:linear-gradient(120deg,var(--primary),var(--primary-2));color:#fff;border-color:transparent}
+.search-row{display:flex;gap:.7rem;flex-wrap:wrap;margin-bottom:1rem}
+.search-box{
+  flex:1 1 260px;display:flex;align-items:center;gap:.5rem;
+  background:#fff;border:1px solid var(--line);border-radius:999px;padding:.55rem 1rem;
+}
+.search-box input{
+  border:none;outline:none;flex:1;font-size:.95rem;background:transparent;color:var(--ink);
+  font-family:inherit;
+}
+.search-box:focus-within{border-color:var(--primary);box-shadow:0 0 0 3px rgba(91,75,219,.12)}
+.article-list{display:grid;grid-template-columns:repeat(2,1fr);gap:1.1rem}
+.article{
+  background:#fff;border:1px solid var(--line);border-radius:16px;padding:1.2rem 1.25rem;
+  display:flex;flex-direction:column;gap:.5rem;transition:.2s;
+}
+.article:hover{border-color:#cfc6f5;box-shadow:var(--shadow);transform:translateY(-3px)}
+.article h3{margin:0;font-size:1.02rem}
+.article p{margin:0;font-size:.9rem;color:var(--muted)}
+.article-foot{display:flex;align-items:center;justify-content:space-between;gap:.6rem;margin-top:.3rem;flex-wrap:wrap}
+.mini-actions{display:flex;gap:.45rem;flex-wrap:wrap}
+.mini{
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.28rem .7rem;font-size:.78rem;font-weight:700;color:var(--ink-2);cursor:pointer;
+  transition:.18s;font-family:inherit;
+}
+.mini:hover{border-color:var(--primary);color:var(--primary)}
+.mini:focus-visible{outline:2px solid var(--primary);outline-offset:2px}
+.mini.active{background:#efeaff;border-color:#c9bdfa;color:var(--primary)}
+.mini.liked{background:#ffeaf2;border-color:#f6bfd7;color:#c33c73}
+.empty-note{color:var(--muted);font-size:.92rem;padding:1rem 0}
+
+/* FAQ */
+.faq{display:grid;gap:.7rem}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:transparent;border:none;font-family:inherit;
+  padding:1rem 1.15rem;font-size:.98rem;font-weight:700;color:var(--ink);
+  display:flex;justify-content:space-between;gap:1rem;cursor:pointer;
+}
+.faq-q:focus-visible{outline:2px solid var(--primary);outline-offset:-2px}
+.faq-q .ico{color:var(--primary);font-weight:800;transition:transform .2s}
+.faq-item.open .faq-q .ico{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .28s ease;padding:0 1.15rem}
+.faq-item.open .faq-a{max-height:420px;padding-bottom:1.05rem}
+.faq-a p{margin:0;color:var(--ink-2);font-size:.93rem}
+
+/* 数据面板 */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;text-align:center}
+.stat{background:#fff;border:1px solid var(--line);border-radius:16px;padding:1.1rem .8rem}
+.stat b{display:block;font-size:clamp(1.25rem,2.2vw,1.7rem);color:var(--primary);line-height:1.2}
+.stat span{font-size:.84rem;color:var(--muted)}
+
+/* 页脚 */
+.site-footer{
+  margin-top:2rem;background:#22243a;color:#c9cbe0;padding:2.6rem 0 1.6rem;
+}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.6rem}
+.site-footer h4{margin:0 0 .7rem;color:#fff;font-size:.98rem}
+.site-footer p{margin:0;font-size:.88rem;color:#a8abc4;line-height:1.9}
+.site-footer a{color:#c9cbe0;font-size:.88rem;display:block;padding:.2rem 0}
+.site-footer a:hover{color:#fff}
+.copyright{border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1.2rem;font-size:.82rem;color:#8d90ab;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+
+/* 回到顶部 */
+.to-top{
+  position:fixed;right:18px;bottom:18px;z-index:60;
+  width:46px;height:46px;border-radius:50%;border:none;cursor:pointer;
+  background:linear-gradient(135deg,var(--primary),var(--accent));color:#fff;
+  font-size:1rem;font-weight:800;box-shadow:0 10px 24px rgba(91,75,219,.35);
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{transform:translateY(-3px)}
+.to-top:focus-visible{outline:2px solid #fff;outline-offset:3px}
+
+/* Toast */
+.toast{
+  position:fixed;left:50%;bottom:84px;transform:translate(-50%,18px);
+  background:#22243a;color:#fff;padding:.65rem 1.15rem;border-radius:999px;
+  font-size:.86rem;font-weight:700;opacity:0;pointer-events:none;z-index:70;
+  transition:opacity .25s,transform .25s;box-shadow:var(--shadow);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* 媒体查询 */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-flex;align-items:center;gap:.35rem}
+  .nav-links{
+    display:none;position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);
+    padding:.8rem 4vw 1rem;flex-direction:column;align-items:flex-start;gap:.2rem;
+    box-shadow:0 14px 26px rgba(40,36,90,.08);
+  }
+  .nav-links.open{display:flex}
+  .nav-links a{width:100%;padding:.55rem 0}
+  .grid-3,.grid-2,.article-list{grid-template-columns:1fr}
+  .tl-item{grid-template-columns:1fr;gap:.35rem}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr}
+  .float-chip{left:8px;bottom:10px}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap nav-bar">
+    <a class="logo" href="#top" aria-label="魔尊杀我前失忆啦 首页">
+      <span class="mark" aria-hidden="true">魔</span>
+      <span>魔尊杀我前失忆啦</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks">菜单 ☰</button>
+    <nav class="nav-links" id="navLinks" aria-label="主导航">
+      <a href="#intro">故事梗概</a>
+      <a href="#plot">剧情脉络</a>
+      <a href="#roles">人物设定</a>
+      <a href="#notes">阅读看点</a>
+      <a href="#faq">常见问题</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">古风仙侠 · 剧情向 · 阅读指南</span>
+        <h1><span class="hl">魔尊杀我前失忆啦</span>：一场被遗忘的血债与重逢</h1>
+        <p class="lead">当执掌魔域数百年的魔尊在动手那一刻忽然忘记了自己是谁，也忘记了眼前这个人为何总在他梦里落泪，《魔尊杀我前失忆啦》的故事便从一个荒腔走板的清晨正式开始。本页整理故事梗概、剧情脉络、人物设定、阅读看点与常见疑问，帮助读者理清这条在遗忘与记忆之间来回摆荡的情感线。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#plot">先看剧情脉络</a>
+          <a class="btn btn-ghost" href="#roles">认识主要人物</a>
+        </div>
+        <div class="meta-row">
+          <div><strong>六个</strong>核心章节</div>
+          <div><strong>双线</strong>记忆结构</div>
+          <div><strong>四季</strong>轮回伏笔</div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1502134249126-9f3755a50d78?auto=format&fit=crop&w=900&q=80" alt="夜色中的山峦与云海，呼应魔尊杀我前失忆啦的古风仙侠氛围" loading="eager">
+        <div class="float-chip"><span class="dot" aria-hidden="true"></span>失忆设定 · 记忆双线</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="intro">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>故事梗概：遗忘之后，恨意如何自处</h2>
+        <p>《魔尊杀我前失忆啦》并不急着讲清谁欠了谁，而是把最锋利的一幕放在开头，再让读者跟着两位主角一起慢慢拼出真相。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <div class="num-badge">01</div>
+          <h3>一句未完的旧誓</h3>
+          <p>魔域深处的血色殿堂里，魔尊曾对那柄贯穿胸口的剑许诺过什么。誓言没有说完，人先倒下，记忆也像被风吹散的灰。故事由此留下第一道裂缝：杀死与保护，原来可以是同一件事的两面。</p>
+        </article>
+        <article class="card">
+          <div class="num-badge">02</div>
+          <h3>失忆不是宽恕</h3>
+          <p>失忆让魔尊卸下了恨，却没有卸下本能。他会在听到某个名字时握紧指节，也会在一场雨里莫名驻足。读者很快明白，记忆可以抹去，身体却记得疼过的地方——这正是《魔尊杀我前失忆啦》最动人的底色。</p>
+        </article>
+        <article class="card">
+          <div class="num-badge">03</div>
+          <h3>归途上的对照</h3>
+          <p>从那之后，一个想找回过去的人，和一个不想再被过去找到的人，被迫走同一条路。他们穿过雪原、渡口与旧战场，每处风景都对应一段被删去的从前，让整条故事线始终保持着清醒的痛感。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="plot">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>剧情脉络：六个章节的情绪转折</h2>
+        <p>以下按推进顺序梳理《魔尊杀我前失忆啦》的关键节点，可作为阅读前的路线图，也可作为读后回顾清单。</p>
+      </div>
+      <div class="timeline">
+        <div class="tl-item">
+          <div class="tl-no">第一章</div>
+          <div>
+            <h3>血色殿堂 · 剑落之后</h3>
+            <p>开场即高潮。魔尊正要完成那场纠缠百年的清算，剑锋却在最后一寸停住。他抬眼发问“你是谁”，把所有读者一起拽进迷雾。这一章埋下了整部作品最重要的质疑：究竟是失忆救了他，还是记忆一直在误导他。</p>
+          </div>
+        </div>
+        <div class="tl-item">
+          <div class="tl-no">第二章</div>
+          <div>
+            <h3>无名渡口 · 借宿一夜</h3>
+            <p>失去身份的魔尊与带剑的神秘旅人同住一间旧屋。炉火明灭之间，两人互相试探：一方要确认对方是否真的忘记，一方要确认自己是否还该动手。对话节制，却把张力推到极高。</p>
+          </div>
+        </div>
+        <div class="tl-item">
+          <div class="tl-no">第三章</div>
+          <div>
+            <h3>旧战场 · 断碑上的名字</h3>
+            <p>碑石上刻着的名字被风沙磨得只剩半边，恰与魔尊梦中反复出现的字句吻合。这一章让“失忆”第一次出现裂口，也让读者意识到，遗忘并非完全的空白，而是一份被刻意压住的选择。</p>
+          </div>
+        </div>
+        <div class="tl-item">
+          <div class="tl-no">第四章</div>
+          <div>
+            <h3>雪原 · 第一次并肩</h3>
+            <p>两人为救一名受伤的孩童短暂联手。魔尊没有用魔力，只以最笨拙的方式背人前行。这份克制，让同行者第一次动摇了立场，也让故事从对峙转向暧昧的同行。</p>
+          </div>
+        </div>
+        <div class="tl-item">
+          <div class="tl-no">第五章</div>
+          <div>
+            <h3>回声殿 · 记忆回潮</h3>
+            <p>旧殿中的残响让魔尊想起片段：不是恨，而是一场未兑现的约定。誓言与背叛的顺序被彻底颠倒，读者在此重新认识前面所有的“无情”，明白那些看似冷酷的举动，其实都是守护的另一种形状。</p>
+          </div>
+        </div>
+        <div class="tl-item">
+          <div class="tl-no">第六章</div>
+          <div>
+            <h3>春潮 · 再见与不再杀</h3>
+            <p>结尾没有把答案说得太满。两人立于春水之畔，一个记得全部，一个只记得温度，但都选择不再回头。这份留白，也是《魔尊杀我前失忆啦》最耐读的部分。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="roles">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>人物设定：谁在替谁记住</h2>
+        <p>角色关系是理解《魔尊杀我前失忆啦》的钥匙。以下四位人物构成故事的骨架，他们的选择彼此牵制，也让失忆不再只是一个人身上的变故。</p>
+      </div>
+      <div class="roles">
+        <article class="card role">
+          <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=700&q=80" alt="云雾缭绕的山林，象征魔尊杀我前失忆啦中魔域的环境" loading="lazy">
+          <div class="role-body">
+            <h3>魔尊</h3>
+            <span class="tag">失忆者</span><span class="tag">守约人</span>
+            <p>掌魔域数百年，性情冷厉，却在动手前一刻忘记了自己的杀意。失忆后的他更接近本心：犹疑、克制，偶尔露出少年般的执拗。他的力量足够毁掉一切，却选择在关键处收手。</p>
+          </div>
+        </article>
+        <article class="card role">
+          <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=700&q=80" alt="雪夜中的山道，对应魔尊杀我前失忆啦中持剑同行者的旅途" loading="lazy">
+          <div class="role-body">
+            <h3>持剑者</h3>
+            <span class="tag">记忆保管人</span><span class="tag">旧日证人</span>
+            <p>背负血债而来，却在对方真正空白的目光里失去了出剑的理由。此人清醒得近乎残忍，每一个隐瞒都是自我拷问。作为魔尊杀我前失忆啦中唯一掌握完整真相的人，她承担的痛感最重。</p>
+          </div>
+        </article>
+        <article class="card role">
+          <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=700&q=80" alt="山间晨雾与溪流，代表魔尊杀我前失忆啦里记录往事的旧书院" loading="lazy">
+          <div class="role-body">
+            <h3>旧书院掌事</h3>
+            <span class="tag">旁证</span><span class="tag">局外人</span>
+            <p>以记录为业，替两代恩怨留下纸面痕迹。他既不完全站在任何一方，也不急着说出答案，像一面需要读者自己擦亮的镜子，为整部作品提供了可靠的回溯线索。</p>
+          </div>
+        </article>
+        <article class="card role">
+          <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=700&q=80" alt="林间光隙与古道，象征魔尊杀我前失忆啦里的孩童与新生希望" loading="lazy">
+          <div class="role-body">
+            <h3>雪原孩童</h3>
+            <span class="tag">转机</span><span class="tag">无立场者</span>
+            <p>不会追问身份，只在意谁肯真正背他走一段路。这个角色登场不多，却让两位主角第一次跨过仇恨的界限，也让读者看见魔尊杀我前失忆啦温柔的另一面。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="notes">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>阅读看点：按主题浏览与筛选</h2>
+        <p>把与《魔尊杀我前失忆啦》相关的细节点评按主题整理，支持关键词搜索与标签筛选。点击“赞”和“收藏”可即时看见状态变化。</p>
+      </div>
+
+      <div class="search-row">
+        <label class="search-box">
+          <span aria-hidden="true">🔍</span>
+          <input type="search" id="searchInput" placeholder="搜索剧情、人物或设定，如：失忆、誓言、渡口" aria-label="搜索阅读看点">
+        </label>
+      </div>
+
+      <div class="filters" id="filters" role="group" aria-label="主题筛选">
+        <button class="chip" data-tag="全部" aria-pressed="true">全部</button>
+        <button class="chip" data-tag="设定" aria-pressed="false">设定</button>
+        <button class="chip" data-tag="人物" aria-pressed="false">人物</button>
+        <button class="chip" data-tag="情感" aria-pressed="false">情感</button>
+        <button class="chip" data-tag="叙事" aria-pressed="false">叙事</button>
+      </div>
+
+      <div class="article-list" id="articleList">
+        <article class="article" data-tag="设定">
+          <h3>失忆发生在动手的一瞬间</h3>
+          <p>《魔尊杀我前失忆啦》把失忆安排在剑落的刹那，而不是事后。这一处理让“遗忘”成为一道刹车，也让后续所有回忆都带着倒计时般的紧迫感。</p>
+          <span class="tag">设定</span>
+          <div class="article-foot">
+            <div class="mini-actions">
+              <button class="mini" data-act="like">👍 赞 <span class="count">128</span></button>
+              <button class="mini" data-act="save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="article" data-tag="叙事">
+          <h3>双线记忆如何避免混乱</h3>
+          <p>作品用“当下同行”与“旧日残片”两条线交叉推进。当下线负责情绪，旧日线负责信息，两线在第五章的回声殿合拢，读者才得见完整拼图。</p>
+          <span class="tag">叙事</span>
+          <div class="article-foot">
+            <div class="mini-actions">
+              <button class="mini" data-act="like">👍 赞 <span class="count">94</span></button>
+              <button class="mini" data-act="save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="article" data-tag="人物">
+          <h3>魔尊的冷，是克制出来的</h3>
+          <p>失忆后的魔尊很少发怒，却总在关键处停手。他的力量叙事被刻意压低，使人物从“不可对抗的压迫”转为“会犹豫的具体的人”，这也让魔尊杀我前失忆啦的角色更有余地。</p>
+          <span class="tag">人物</span>
+          <div class="article-foot">
+            <div class="mini-actions">
+              <button class="mini" data-act="like">👍 赞 <span class="count">156</span></button>
+              <button class="mini" data-act="save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="article" data-tag="情感">
+          <h3>誓言与背叛的先后顺序</h3>
+          <p>真正让读者反转认知的，不是谁杀了谁，而是誓言的先后。若约定先于背叛，那么杀意本身就是守护的另一种表达，这一层因果构成了全篇的情感支点。</p>
+          <span class="tag">情感</span>
+          <div class="article-foot">
+            <div class="mini-actions">
+              <button class="mini" data-act="like">👍 赞 <span class="count">171</span></button>
+              <button class="mini" data-act="save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="article" data-tag="设定">
+          <h3>四季轮回的伏笔安排</h3>
+          <p>雪原、渡口、旧殿、春潮对应四时轮转。每换一处季节，记忆的封印就被松开一寸。这种安排让魔尊杀我前失忆啦的节奏清晰而有呼吸感。</p>
+          <span class="tag">设定</span>
+          <div class="article-foot">
+            <div class="mini-actions">
+              <button class="mini" data-act="like">👍 赞 <span class="count">86</span></button>
+              <button class="mini" data-act="save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="article" data-tag="情感">
+          <h3>结尾留白的克制</h3>
+          <p>一个记得全部，一个只记得温度，两人都不再回头。作品没有安排完整和解，而是把决定权交还给过程。这种克制让读者久久停留在最后一幕。</p>
+          <span class="tag">情感</span>
+          <div class="article-foot">
+            <div class="mini-actions">
+              <button class="mini" data-act="like">👍 赞 <span class="count">203</span></button>
+              <button class="mini" data-act="save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-note" id="emptyNote" hidden>没有找到匹配的内容，试试更换关键词，或选择“全部”。</p>
+    </div>
+  </section>
+
+  <section id="stats" aria-label="阅读数据">
+    <div class="wrap">
+      <div class="stats">
+        <div class="stat"><b>6</b><span>核心章节</span></div>
+        <div class="stat"><b>4</b><span>主要人物</span></div>
+        <div class="stat"><b>2</b><span>记忆双线</span></div>
+        <div class="stat"><b>12</b><span>关键伏笔</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>常见问题</h2>
+        <p>关于《魔尊杀我前失忆啦》阅读顺序与设定的几个高频疑问，折叠展开即可查看。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">《魔尊杀我前失忆啦》适合按什么顺序读？<span class="ico" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>建议顺着六个章节的整体顺序阅读。故事以当下同行与旧日残片交叉推进，若打乱顺序，第五章的记忆合拢会失去冲力。读完后可按主题重看人物设定，体会伏笔回收的对应关系。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">失忆设定会不会让结局显得轻飘？<span class="ico" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>恰好相反。失忆删除的是信息，不是疼感。魔尊的身体本能、持剑者的沉默与旧书院的卷宗共同构成了另一种记忆，让结局的留白有据可依，而非悬空。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">两位主角的关系到底是什么？<span class="ico" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>是血债的双方，也是唯一记得彼此的人。作品回避简单归类，用“借宿一夜”“雪原并肩”等共同经历，让关系从对立滑向同行，最终落在克制而不解答的状态。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">为什么把开头定在动手的一刻？<span class="ico" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>开场即高潮，能把读者的注意力从“会发生什么”转向“为什么会这样”。这一安排同时确立了《魔尊杀我前失忆啦》全篇的追问方式：先给出结果，再慢慢还原代价。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>关于本页</h4>
+        <p>本页为《魔尊杀我前失忆啦》的剧情说明与阅读指南，汇集故事梗概、剧情脉络、人物设定与常见疑问，帮助读者理清魔尊杀我前失忆啦的记忆双线与伏笔结构。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <a href="#intro">故事梗概</a>
+        <a href="#plot">剧情脉络</a>
+        <a href="#roles">人物设定</a>
+        <a href="#notes">阅读看点</a>
+      </div>
+      <div>
+        <h4>延伸阅读</h4>
+        <a href="#roles">魔尊与持剑者关系</a>
+        <a href="#notes">失忆设定解析</a>
+        <a href="#faq">结局留白讨论</a>
+        <a href="#plot">四季伏笔整理</a>
+      </div>
+    </div>
+    <div class="copyright">
+      <span>© 2026 魔尊杀我前失忆啦 · 剧情与阅读指南</span>
+      <span>关键词：魔尊杀我前失忆啦、古风仙侠、剧情解析</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var navLinks = document.getElementById('navLinks');
+  navToggle.addEventListener('click', function(){
+    var open = navLinks.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  navLinks.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      if(navLinks.classList.contains('open')){
+        navLinks.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+      }
+    });
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 1800);
+  }
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 520);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var btn = item.querySelector('.faq-q');
+    btn.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 文章 赞 / 收藏 */
+  document.querySelectorAll('#articleList .mini').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var act = btn.getAttribute('data-act');
+      if(act === 'like'){
+        var countEl = btn.querySelector('.count');
+        var n = parseInt(countEl.textContent, 10);
+        var liked = btn.classList.toggle('liked');
+        countEl.textContent = liked ? n + 1 : n - 1;
+        if(liked){ btn.firstChild.nodeValue = '👍 已赞 '; showToast('已点赞'); }
+        else { btn.firstChild.nodeValue = '👍 赞 '; showToast('已取消点赞'); }
+      } else if(act === 'save'){
+        var saved = btn.classList.toggle('active');
+        btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+        showToast(saved ? '已加入收藏' : '已取消收藏');
+      }
+    });
+  });
+
+  /* 标签筛选 + 搜索过滤 */
+  var chips = document.querySelectorAll('#filters .chip');
+  var articles = Array.prototype.slice.call(document.querySelectorAll('#articleList .article'));
+  var emptyNote = document.getElementById('emptyNote');
+  var searchInput = document.getElementById('searchInput');
+  var currentTag = '全部';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    articles.forEach(function(card){
+      var tag = card.getAttribute('data-tag');
+      var text = card.textContent.toLowerCase();
+      var tagOk = (currentTag === '全部') || (tag === currentTag);
+      var kwOk = !kw || text.indexOf(kw) !== -1;
+      var show = tagOk && kwOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyNote.hidden = visible !== 0;
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      currentTag = chip.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+
+  searchInput.addEventListener('input', applyFilter);
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "魔尊杀我前失忆啦",
+  "url": "https://example.com/",
+  "description": "魔尊杀我前失忆啦是古风仙侠剧情主题，本页提供人物关系、设定解析、章节看点与读者评价，帮助读者了解魔尊杀我前失忆啦的剧情脉络与阅读顺序。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "魔尊杀我前失忆啦"
+  },
+  "about": {
+    "@type": "CreativeWork",
+    "name": "魔尊杀我前失忆啦",
+    "genre": "古风仙侠",
+    "inLanguage": "zh-CN"
+  }
+}
+</script>
+</body>
+</html>
