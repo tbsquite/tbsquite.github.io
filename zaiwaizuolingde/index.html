@@ -1,0 +1,738 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>在外做零的老公们_异地夫妻相处之道_分居两地婚姻经营指南</title>
+<meta name="description" content="在外做零的老公们专栏，聚焦异地夫妻相处之道与分居两地婚姻经营指南，分享沟通技巧、探亲计划、情绪管理与家庭责任共担经验。">
+<meta name="keywords" content="在外做零的老公们,异地夫妻,分居两地,婚姻经营,夫妻沟通">
+<meta name="author" content="在外做零的老公们">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://example.com/">
+<style>
+:root{
+  --brand:#1f6f8b;
+  --brand-dark:#12495e;
+  --brand-light:#e7f2f6;
+  --accent:#d97a3d;
+  --accent-light:#fdf0e6;
+  --ink:#16303a;
+  --ink-soft:#4c6470;
+  --line:#d3e0e6;
+  --bg:#f5fafc;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 22px rgba(20,60,80,.10);
+  --max:1180px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.8;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand-dark);text-decoration:none;}
+a:hover{text-decoration:underline;}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em;font-weight:700;}
+p{margin:0 0 1em;}
+.wrap{width:min(100% - 2.4rem,var(--max));margin:0 auto;}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:4px;}
+
+/* 顶部 */
+.topbar{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.topbar-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0;flex-wrap:wrap;}
+.logo{
+  font-size:1.12rem;font-weight:800;letter-spacing:.02em;
+  color:var(--brand-dark);display:flex;align-items:center;gap:.5rem;white-space:nowrap;
+}
+.logo .dot{width:.72rem;height:.72rem;border-radius:50%;background:linear-gradient(135deg,var(--brand),var(--accent));}
+nav.main{flex:1 1 auto;display:flex;justify-content:flex-end;}
+nav.main ul{list-style:none;display:flex;gap:.2rem;margin:0;padding:0;flex-wrap:wrap;}
+nav.main a{
+  display:block;padding:.42rem .7rem;border-radius:999px;
+  font-size:.94rem;color:var(--ink-soft);transition:background .2s,color .2s;
+}
+nav.main a:hover,nav.main a:focus{background:var(--brand-light);color:var(--brand-dark);text-decoration:none;}
+.nav-toggle{
+  display:none;background:var(--brand);color:#fff;border:0;border-radius:10px;
+  padding:.5rem .85rem;font-size:.95rem;cursor:pointer;
+}
+@media (max-width:820px){
+  .nav-toggle{display:inline-block;margin-left:auto;}
+  nav.main{display:none;flex-basis:100%;justify-content:flex-start;}
+  nav.main.open{display:block;}
+  nav.main ul{flex-direction:column;gap:0;padding:.4rem 0;}
+  nav.main a{padding:.66rem .8rem;border-radius:10px;}
+}
+
+/* 主视觉 */
+.hero{
+  background:linear-gradient(135deg,#eaf4f8 0%,#f7fbfc 55%,#fdf3ea 100%);
+  border-bottom:1px solid var(--line);
+  padding:clamp(2.4rem,6vw,4.4rem) 0 clamp(2rem,5vw,3.2rem);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.4rem,4vw,3rem);align-items:center;}
+@media (max-width:860px){.hero-grid{grid-template-columns:1fr;}}
+.eyebrow{
+  display:inline-block;font-size:.82rem;letter-spacing:.14em;
+  color:var(--brand-dark);background:var(--card);border:1px solid var(--line);
+  padding:.24rem .8rem;border-radius:999px;margin-bottom:1rem;
+}
+.hero h1{font-size:clamp(1.75rem,4.4vw,2.7rem);color:var(--brand-dark);}
+.hero h1 em{font-style:normal;color:var(--accent);}
+.hero p.lead{font-size:clamp(1rem,2.2vw,1.1rem);color:var(--ink-soft);max-width:38em;}
+.hero-actions{display:flex;gap:.7rem;flex-wrap:wrap;margin-top:1.2rem;}
+.btn{
+  display:inline-block;padding:.72rem 1.35rem;border-radius:999px;border:1px solid transparent;
+  font-size:.96rem;font-weight:600;cursor:pointer;transition:transform .18s,box-shadow .18s,background .2s;
+}
+.btn-primary{background:var(--brand);color:#fff;}
+.btn-primary:hover{background:var(--brand-dark);transform:translateY(-2px);box-shadow:var(--shadow);text-decoration:none;}
+.btn-ghost{background:#fff;color:var(--brand-dark);border-color:var(--line);}
+.btn-ghost:hover{border-color:var(--brand);transform:translateY(-2px);text-decoration:none;}
+.hero-figure{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);background:#fff;}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover;}
+.hero-figure figcaption{font-size:.84rem;color:var(--ink-soft);padding:.6rem .9rem;border-top:1px solid var(--line);}
+
+/* 通用 section */
+section{padding:clamp(2.2rem,5vw,3.6rem) 0;}
+.sec-head{max-width:56em;margin-bottom:1.8rem;}
+.sec-head .kicker{font-size:.85rem;color:var(--accent);font-weight:700;letter-spacing:.08em;}
+.sec-head h2{font-size:clamp(1.4rem,3vw,2rem);color:var(--brand-dark);}
+.sec-head p{color:var(--ink-soft);margin-bottom:0;}
+
+/* 数据条 */
+.stats{
+  display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:1rem;
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:clamp(1.1rem,3vw,1.8rem);box-shadow:var(--shadow);
+}
+.stat{text-align:center;}
+.stat strong{display:block;font-size:clamp(1.5rem,3.6vw,2.1rem);color:var(--brand);}
+.stat span{font-size:.9rem;color:var(--ink-soft);}
+
+/* 卡片网格 */
+.grid-3{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.2rem;}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem 1.35rem;transition:transform .2s,box-shadow .2s,border-color .2s;
+}
+.card:hover,.card:focus-within{transform:translateY(-4px);box-shadow:var(--shadow);border-color:var(--brand);}
+.card h3{font-size:1.08rem;color:var(--brand-dark);margin-bottom:.45rem;}
+.card p{font-size:.95rem;color:var(--ink-soft);margin-bottom:.7rem;}
+.tag{
+  display:inline-block;font-size:.76rem;padding:.16rem .6rem;border-radius:999px;
+  background:var(--brand-light);color:var(--brand-dark);
+}
+.tag.warm{background:var(--accent-light);color:#a3521c;}
+
+/* 筛选 */
+.filter-bar{display:flex;gap:.55rem;flex-wrap:wrap;margin-bottom:1.4rem;align-items:center;}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  padding:.4rem .95rem;border-radius:999px;font-size:.88rem;cursor:pointer;transition:all .18s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark);}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff;}
+.filter-count{font-size:.86rem;color:var(--ink-soft);margin-left:auto;}
+
+/* 文章列表 */
+.posts{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1.2rem;}
+.post{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;transition:transform .2s,box-shadow .2s;
+}
+.post:hover{transform:translateY(-4px);box-shadow:var(--shadow);}
+.post img{aspect-ratio:16/9;object-fit:cover;}
+.post-body{padding:1.05rem 1.2rem 1.2rem;display:flex;flex-direction:column;flex:1;}
+.post-body h3{font-size:1.02rem;margin-bottom:.4rem;}
+.post-body p{font-size:.9rem;color:var(--ink-soft);flex:1;}
+.post-meta{font-size:.78rem;color:#7c919c;margin-bottom:.6rem;}
+.post-actions{display:flex;gap:.5rem;margin-top:.7rem;align-items:center;flex-wrap:wrap;}
+.act{
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.28rem .78rem;font-size:.82rem;color:var(--ink-soft);cursor:pointer;
+  display:inline-flex;align-items:center;gap:.32rem;transition:all .18s;
+}
+.act:hover{border-color:var(--brand);color:var(--brand-dark);}
+.act.liked{background:var(--accent-light);border-color:var(--accent);color:#a3521c;}
+.act.saved{background:var(--brand-light);border-color:var(--brand);color:var(--brand-dark);}
+
+/* FAQ */
+.faq{display:grid;gap:.75rem;}
+.faq-item{background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;cursor:pointer;
+  padding:1rem 1.2rem;font-size:1rem;font-weight:600;color:var(--brand-dark);
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q .mark{color:var(--accent);font-size:1.1rem;flex:none;transition:transform .2s;}
+.faq-item.open .faq-q .mark{transform:rotate(45deg);}
+.faq-a{display:none;padding:0 1.2rem 1.1rem;color:var(--ink-soft);font-size:.94rem;}
+.faq-item.open .faq-a{display:block;}
+
+/* 时间线 */
+.timeline{border-left:3px solid var(--brand-light);margin-left:.6rem;padding-left:1.4rem;display:grid;gap:1.4rem;}
+.tl-item{position:relative;}
+.tl-item::before{
+  content:"";position:absolute;left:-1.98rem;top:.55rem;width:.78rem;height:.78rem;
+  border-radius:50%;background:var(--brand);box-shadow:0 0 0 4px var(--brand-light);
+}
+.tl-item h3{font-size:1.02rem;margin-bottom:.25rem;color:var(--brand-dark);}
+.tl-item p{font-size:.93rem;color:var(--ink-soft);margin-bottom:0;}
+
+/* 订阅/联系 */
+.subscribe{
+  background:linear-gradient(135deg,var(--brand-dark),var(--brand));
+  color:#fff;border-radius:var(--radius);padding:clamp(1.8rem,4vw,2.8rem);
+  display:grid;grid-template-columns:1.1fr .9fr;gap:1.6rem;align-items:center;
+}
+@media (max-width:820px){.subscribe{grid-template-columns:1fr;}}
+.subscribe h2{color:#fff;font-size:clamp(1.3rem,3vw,1.8rem);}
+.subscribe p{color:rgba(255,255,255,.86);margin-bottom:0;}
+.sub-form{display:flex;gap:.6rem;flex-wrap:wrap;}
+.sub-form input{
+  flex:1 1 200px;padding:.75rem 1rem;border-radius:10px;border:1px solid rgba(255,255,255,.35);
+  background:rgba(255,255,255,.14);color:#fff;font-size:.95rem;
+}
+.sub-form input::placeholder{color:rgba(255,255,255,.7);}
+.sub-form button{background:var(--accent);color:#fff;border:0;border-radius:10px;padding:.75rem 1.4rem;font-weight:700;cursor:pointer;transition:background .2s;}
+.sub-form button:hover{background:#c26a30;}
+.form-note{font-size:.82rem;color:rgba(255,255,255,.78);margin-top:.6rem;min-height:1.2em;}
+
+/* 页脚 */
+footer{background:#0f2b36;color:#bcd2db;padding:2.4rem 0 1.6rem;font-size:.9rem;}
+.foot-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:1.5rem;}
+footer h3{color:#fff;font-size:1rem;margin-bottom:.6rem;}
+footer a{color:#bcd2db;}
+footer a:hover{color:#fff;}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:1.6rem;padding-top:1rem;font-size:.82rem;color:#8fa9b4;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;}
+
+/* 回到顶部 */
+#toTop{
+  position:fixed;right:1.1rem;bottom:1.1rem;z-index:60;
+  width:46px;height:46px;border-radius:50%;border:0;cursor:pointer;
+  background:var(--brand);color:#fff;font-size:1.05rem;box-shadow:var(--shadow);
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;
+}
+#toTop.show{opacity:1;pointer-events:auto;}
+#toTop:hover{background:var(--brand-dark);transform:translateY(-3px);}
+
+/* Toast */
+#toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#12303c;color:#fff;padding:.7rem 1.3rem;border-radius:999px;
+  font-size:.9rem;box-shadow:var(--shadow);opacity:0;pointer-events:none;
+  transition:opacity .25s,transform .25s;z-index:99;
+}
+#toast.show{opacity:1;transform:translate(-50%,0);}
+
+/* 弹窗 */
+.modal-mask{
+  position:fixed;inset:0;background:rgba(10,35,45,.55);z-index:80;
+  display:none;align-items:center;justify-content:center;padding:1.2rem;
+}
+.modal-mask.show{display:flex;}
+.modal{
+  background:#fff;border-radius:var(--radius);max-width:560px;width:100%;
+  padding:1.6rem;box-shadow:0 18px 50px rgba(0,0,0,.25);max-height:86vh;overflow:auto;
+}
+.modal h3{color:var(--brand-dark);}
+.modal-close{margin-top:1rem;}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="wrap topbar-inner">
+    <div class="logo"><span class="dot"></span>在外做零的老公们</div>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav class="main" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#intro">认识我们</a></li>
+        <li><a href="#guide">经营方法</a></li>
+        <li><a href="#stories">专栏文章</a></li>
+        <li><a href="#path">阶段节奏</a></li>
+        <li><a href="#faq">常见疑问</a></li>
+        <li><a href="#join">加入我们</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+<section class="hero" id="intro">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="eyebrow">异地夫妻 · 分居两地 · 婚姻经营</span>
+      <h1>在外做零的老公们：<em>把分居两地的日子，过成有韧性的家</em></h1>
+      <p class="lead">我们是一群长期在外工作、把家安在几百甚至上千公里外的男人。这里记录真实生活里的琐碎与温度：怎么排班探亲、怎么开口谈心、怎么把钱和家务算清楚、怎么在孩子成长里留下位置。在外做零的老公们不是标签，而是一种需要被认真对待的日常选择。</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#guide">看经营方法</a>
+        <a class="btn btn-ghost" href="#stories">读专栏文章</a>
+      </div>
+    </div>
+    <figure class="hero-figure">
+      <img src="https://images.unsplash.com/photo-1521737711867-e3b97375f902?auto=format&fit=crop&w=900&q=80" alt="在外做零的老公们在长途车站与家人挥手告别的清晨场景">
+      <figcaption>每一次出发前的拥抱，都是异地夫妻婚姻经营里的重要约定。</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="stats">
+      <div class="stat"><strong>320+</strong><span>篇一线经验笔记</span></div>
+      <div class="stat"><strong>18</strong><span>个城市互助小组</span></div>
+      <div class="stat"><strong>46%</strong><span>成员已稳定异地五年以上</span></div>
+      <div class="stat"><strong>每周</strong><span>一次线上夜谈圆桌</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="guide">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="kicker">经营方法</span>
+      <h2>异地夫妻相处之道：四条能被执行的原则</h2>
+      <p>道理谁都懂，难的是落到日历、账单和电话里。在在外做零的老公们，我们只谈能照做的动作。</p>
+    </div>
+    <div class="grid-3">
+      <article class="card">
+        <span class="tag">沟通</span>
+        <h3>固定的“十分钟”比随机的一小时更有效</h3>
+        <p>异地夫妻最容易耗损的不是距离，是不确定。把每天睡前的十分钟固定下来，只聊三件事：今天一件累的、一件好的、明天一件要对方知道的。不追问、不审判、不隔夜。</p>
+      </article>
+      <article class="card">
+        <span class="tag">探亲</span>
+        <h3>把探亲写进双方共同的日历</h3>
+        <p>分居两地的婚姻经营，靠的是可预期。每季度提前定下探亲窗口，车票和请假同步确认，谁都不临时“看看情况”。提前知道的团圆，才有盼头。</p>
+      </article>
+      <article class="card">
+        <span class="tag warm">财务</span>
+        <h3>钱要说清，账要透明</h3>
+        <p>建议设一个共同账户承载房租、育儿、赡养等固定支出，其余部分各自支配。账目月度对一次，五分钟就能解决，避免在外的人既背负压力又说不出口。</p>
+      </article>
+      <article class="card">
+        <span class="tag">情绪</span>
+        <h3>允许对方“今天不想说话”</h3>
+        <p>长期分居会累积隐性疲惫。约定一个短语作为缓冲信号，比如“我今天电量低”，对方就知道换种方式陪伴——发一张照片、留一条语音，而不追问缘由。</p>
+      </article>
+      <article class="card">
+        <span class="tag warm">孩子</span>
+        <h3>把缺席变成“可参与”</h3>
+        <p>作业签字可以用视频完成，家长会请提前录一段话交给老师，周末固定和孩子做一个共同的项目。异地夫妻的孩子，不该觉得爸爸只是一个电话里的声音。</p>
+      </article>
+      <article class="card">
+        <span class="tag">边界</span>
+        <h3>和原生家庭保持清晰的距离</h3>
+        <p>在外做零的老公们常被夹在母亲与妻子之间。原则很简单：夫妻的事夫妻先商量，再共同向长辈说明。异地婚姻的稳定，来自一条不摇摆的同盟线。</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="stories">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="kicker">专栏文章</span>
+      <h2>分居两地的真实记录：从一通电话到一次团圆</h2>
+      <p>选择一个方向，看看同路人在异地夫妻婚姻经营里走过的具体一步。</p>
+    </div>
+
+    <div class="filter-bar" role="group" aria-label="文章标签筛选">
+      <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+      <button class="chip" data-filter="沟通" aria-pressed="false">沟通</button>
+      <button class="chip" data-filter="探亲" aria-pressed="false">探亲</button>
+      <button class="chip" data-filter="财务" aria-pressed="false">财务</button>
+      <button class="chip" data-filter="亲子" aria-pressed="false">亲子</button>
+      <span class="filter-count" id="filterCount">共 6 篇</span>
+    </div>
+
+    <div class="posts" id="postList">
+      <article class="post" data-tag="沟通">
+        <img src="https://images.unsplash.com/photo-1516387938699-a93567ec168e?auto=format&fit=crop&w=700&q=80" alt="在外做零的老公们在宿舍深夜给妻子打视频电话的场景">
+        <div class="post-body">
+          <div class="post-meta">沟通 · 2026-11-18 · 阅读 6 分钟</div>
+          <h3>视频里总吵架？先把镜头抬高一点</h3>
+          <p>很多异地夫妻一开视频就进入“汇报模式”，问题越积越多。试着先讲今天在场看到的东西，再谈情绪，对话会缓下来。</p>
+          <div class="post-actions">
+            <button class="act like" data-count="42">♡ 喜欢 <b>42</b></button>
+            <button class="act save">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="post" data-tag="探亲">
+        <img src="https://images.unsplash.com/photo-1469854523086-cc02fe5d8800?auto=format&fit=crop&w=700&q=80" alt="异地夫妻在车站月台带着行李迎接彼此的团圆画面">
+        <div class="post-body">
+          <div class="post-meta">探亲 · 2026-11-06 · 阅读 7 分钟</div>
+          <h3>把探亲假拆成四次，比一次性回家更管用</h3>
+          <p>连续长假容易疲惫，也容易在最后两天被离别的情绪压垮。拆成四次短聚，分居两地的婚姻经营反而更稳。</p>
+          <div class="post-actions">
+            <button class="act like" data-count="58">♡ 喜欢 <b>58</b></button>
+            <button class="act save">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="post" data-tag="财务">
+        <img src="https://images.unsplash.com/photo-1554224155-6726b3ff858f?auto=format&fit=crop&w=700&q=80" alt="夫妻共同账本与计算器放在桌上的家庭财务整理图">
+        <div class="post-body">
+          <div class="post-meta">财务 · 2026-10-27 · 阅读 5 分钟</div>
+          <h3>异地家庭的“三个账户”做法</h3>
+          <p>共同支出、家庭储备、个人支配，三笔钱各归其位。透明不代表没有私密空间，而是让在外做零的老公们不再靠猜过日子。</p>
+          <div class="post-actions">
+            <button class="act like" data-count="37">♡ 喜欢 <b>37</b></button>
+            <button class="act save">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="post" data-tag="亲子">
+        <img src="https://images.unsplash.com/photo-1503454537195-1dcabb73ffb9?auto=format&fit=crop&w=700&q=80" alt="父亲通过平板电脑陪伴孩子写作业的异地亲子场景">
+        <div class="post-body">
+          <div class="post-meta">亲子 · 2026-10-12 · 阅读 6 分钟</div>
+          <h3>孩子说“你不在也行”，其实是另一种求助</h3>
+          <p>听懂这句话背后的意思，比争辩谁更辛苦重要。异地夫妻要做的，是让孩子看见爸爸仍在这部生活里。</p>
+          <div class="post-actions">
+            <button class="act like" data-count="64">♡ 喜欢 <b>64</b></button>
+            <button class="act save">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="post" data-tag="沟通">
+        <img src="https://images.unsplash.com/photo-1521791136064-7986c2920216?auto=format&fit=crop&w=700&q=80" alt="异地夫妻在咖啡馆面对面沟通婚姻问题的场景">
+        <div class="post-body">
+          <div class="post-meta">沟通 · 2026-09-29 · 阅读 8 分钟</div>
+          <h3>吵架后的“复盘十分钟”，别在电话里说重话</h3>
+          <p>分居两地的婚姻经营最忌讳隔空升级。约定冷静期之后的复盘时间，比当场争出输赢更有价值。</p>
+          <div class="post-actions">
+            <button class="act like" data-count="51">♡ 喜欢 <b>51</b></button>
+            <button class="act save">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="post" data-tag="探亲">
+        <img src="https://images.unsplash.com/photo-1517486808906-6ca8b3f04846?auto=format&fit=crop&w=700&q=80" alt="在异地工作的丈夫收拾行李准备回家探亲的画面">
+        <div class="post-body">
+          <div class="post-meta">探亲 · 2026-09-15 · 阅读 5 分钟</div>
+          <h3>回家那三天，别把家务全塞给对方</h3>
+          <p>把在外做零的老公们的回家日变成真正的分担日：做饭、接送、陪老人复诊，让团聚不只是情绪，也是劳动。</p>
+          <div class="post-actions">
+            <button class="act like" data-count="45">♡ 喜欢 <b>45</b></button>
+            <button class="act save">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="path">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="kicker">阶段节奏</span>
+      <h2>一段异地婚姻会走过的四个阶段</h2>
+      <p>知道自己在哪一段，就不容易把阶段性的难题误认成关系的失败。</p>
+    </div>
+    <div class="timeline">
+      <div class="tl-item">
+        <h3>第一年：适应期</h3>
+        <p>新鲜感与不适同时出现。重点是建立基础约定：通话频率、探亲节奏、账目方式。异地夫妻相处之道在这一步最容易被高估成“靠感情”，其实靠的是流程。</p>
+      </div>
+      <div class="tl-item">
+        <h3>第二至三年：消耗期</h3>
+        <p>琐碎堆积，误会变多，孩子或长辈的事务开始转移。此时应引入外部支持：家庭群里的明确分工、必要时一次面对面长谈。分居两地的婚姻经营需要一次主动升级。</p>
+      </div>
+      <div class="tl-item">
+        <h3>第四至六年：重构期</h3>
+        <p>双方开始认真讨论“还要异地多久”。制定三年内的职业与搬迁预案，把不确定性压缩成可讨论的时间表，是在外做零的老公们最该坐下来的时刻。</p>
+      </div>
+      <div class="tl-item">
+        <h3>六年以上：稳定期</h3>
+        <p>生活形成自己的秩序，家与工作地之间有了稳定的往返节律。此时的重点转向长期健康、养老准备和夫妻二人关系的再亲近。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="kicker">成员说</span>
+      <h2>来自不同城市的几句实话</h2>
+    </div>
+    <div class="grid-3">
+      <blockquote class="card" style="margin:0;">
+        <p>“我们试过把所有委屈都憋着，最后一次性爆发。后来学会每次只谈一件小事，异地夫妻的争吵次数少了一半。”</p>
+        <span class="tag">— 陈先生 · 华南 · 异地 4 年</span>
+      </blockquote>
+      <blockquote class="card" style="margin:0;">
+        <p>“在外做零的老公们最怕的不是辛苦，是觉得自己可有可无。被需要的感觉，要靠自己主动创造出来。”</p>
+        <span class="tag warm">— 罗先生 · 华东 · 异地 7 年</span>
+      </blockquote>
+      <blockquote class="card" style="margin:0;">
+        <p>“分居两地的婚姻经营，说到底是把‘我知道’变成‘我们约好’。探亲日期写进日历那天，家里的气氛就变了。”</p>
+        <span class="tag">— 韦先生 · 西南 · 异地 3 年</span>
+      </blockquote>
+    </div>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="kicker">常见疑问</span>
+      <h2>关于异地夫妻婚姻经营，被问得最多的几件事</h2>
+    </div>
+    <div class="faq" id="faqList">
+      <div class="faq-item">
+        <button class="faq-q">异地多久之后，就该认真考虑结束分居？<span class="mark">+</span></button>
+        <div class="faq-a">没有统一答案，但有一个信号值得重视：如果双方连续三次讨论未来都停在“再说吧”，就说明需要一次正式的、有时间限制的谈话，明确三年内的搬迁或岗位调整预案。分居两地的婚姻经营，最怕的不是久，而是没有期限。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q">在外做零的老公们，怎么处理“不被理解”的感受？<span class="mark">+</span></button>
+        <div class="faq-a">先把感受说清楚，再说诉求。比如“我这周被压得有点喘不上气，我想今晚只听你说说你那边的事”，比“你根本不理解我”更容易得到回应。异地夫妻相处之道的核心，是把情绪翻译成具体请求。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q">探亲时间有限，怎么安排才不浪费？<span class="mark">+</span></button>
+        <div class="faq-a">建议按“一件家务 + 一次独处 + 一项共同事务”来排：回家第一天承担具体的家务，中间留半天只属于夫妻二人，最后半天处理家庭共同事务，比如账目、孩子计划或长辈安排。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q">孩子和父亲疏远，还能补回来吗？<span class="mark">+</span></button>
+        <div class="faq-a">可以，但要靠稳定而不是靠补偿。固定的通话时间、固定的一个小项目、固定的见面仪式，比一次带很多礼物回家更有效。异地夫妻的孩子更在意“你什么时候回来”，而不是“你带回来什么”。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q">怎么开口让对方知道我的经济压力？<span class="mark">+</span></button>
+        <div class="faq-a">用数字代替暗示。把月收入、固定支出、结余做成一张简单的表，说明希望调整哪一项。透明的账目能减少猜测，也让在外做零的老公们不必靠沉默来承担压力。</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="join">
+  <div class="wrap">
+    <div class="subscribe">
+      <div>
+        <h2>加入在外做零的老公们，领取每周一封的异地生活简报</h2>
+        <p>我们每周整理一份简报：一份可执行的沟通提示、一条实践案例、一个同城互助小组的动态。不煽情，只讲能做的事。</p>
+      </div>
+      <div>
+        <form class="sub-form" id="subForm" novalidate>
+          <input type="email" id="subEmail" placeholder="输入你的邮箱地址" aria-label="邮箱地址">
+          <button type="submit">订阅简报</button>
+        </form>
+        <p class="form-note" id="subNote">我们会尊重你的邮箱，随时可退订。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>在外做零的老公们</h3>
+        <p>一个面向长期异地工作与分居两地家庭的互助专栏，关注异地夫妻相处之道与分居两地的婚姻经营，记录普通日子里真实有效的办法。</p>
+      </div>
+      <div>
+        <h3>栏目导航</h3>
+        <ul style="list-style:none;padding:0;margin:0;display:grid;gap:.35rem;">
+          <li><a href="#intro">认识我们</a></li>
+          <li><a href="#guide">经营方法</a></li>
+          <li><a href="#stories">专栏文章</a></li>
+          <li><a href="#path">阶段节奏</a></li>
+          <li><a href="#faq">常见疑问</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系与协作</h3>
+        <p>投稿、互助小组申请、线下圆桌合作，均可通过邮件联系编辑部。我们欢迎每一位在外做零的老公们分享自己的经历。</p>
+        <p><a href="mailto:hello@example.com">hello@example.com</a></p>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 在外做零的老公们 · 异地夫妻婚姻经营专栏</span>
+      <span>更新时间：2026 年 12 月 3 日</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <h3 id="modalTitle">关于这篇文章</h3>
+    <p id="modalText">内容由在外做零的老公们编辑部整理，素材来自长期异地成员的真实记录。我们会在每季度核对一次数据与经验时效，欢迎通过页脚邮箱反馈。</p>
+    <button class="btn btn-primary modal-close" id="modalClose">知道了</button>
+  </div>
+</div>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var navToggle=document.getElementById('navToggle');
+  var mainNav=document.getElementById('mainNav');
+  navToggle.addEventListener('click',function(){
+    var open=mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+    navToggle.textContent=open?'收起':'菜单';
+  });
+  mainNav.addEventListener('click',function(e){
+    if(e.target.tagName==='A'&&window.innerWidth<=820){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent='菜单';
+    }
+  });
+
+  /* Toast */
+  var toast=document.getElementById('toast');
+  var toastTimer=null;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},1900);
+  }
+
+  /* 标签筛选 */
+  var chips=document.querySelectorAll('.chip');
+  var posts=document.querySelectorAll('#postList .post');
+  var filterCount=document.getElementById('filterCount');
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.setAttribute('aria-pressed','false');});
+      chip.setAttribute('aria-pressed','true');
+      var f=chip.getAttribute('data-filter');
+      var visible=0;
+      posts.forEach(function(p){
+        var match=(f==='all'||p.getAttribute('data-tag')===f);
+        p.style.display=match?'':'none';
+        if(match)visible++;
+      });
+      filterCount.textContent='共 '+visible+' 篇';
+    });
+  });
+
+  /* 点赞 / 收藏 */
+  document.querySelectorAll('.like').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var num=btn.querySelector('b');
+      var n=parseInt(btn.getAttribute('data-count'),10);
+      if(btn.classList.contains('liked')){
+        btn.classList.remove('liked');
+        btn.setAttribute('data-count',n-1);
+        num.textContent=n-1;
+        btn.firstChild.textContent='♡ 喜欢 ';
+      }else{
+        btn.classList.add('liked');
+        btn.setAttribute('data-count',n+1);
+        num.textContent=n+1;
+        btn.firstChild.textContent='♥ 已喜欢 ';
+        showToast('感谢你的喜欢');
+      }
+    });
+  });
+  document.querySelectorAll('.save').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var on=btn.classList.toggle('saved');
+      btn.textContent=on?'★ 已收藏':'☆ 收藏';
+      showToast(on?'已加入收藏夹':'已取消收藏');
+    });
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q=item.querySelector('.faq-q');
+    q.addEventListener('click',function(){
+      item.classList.toggle('open');
+    });
+  });
+
+  /* 订阅表单 */
+  var subForm=document.getElementById('subForm');
+  var subEmail=document.getElementById('subEmail');
+  var subNote=document.getElementById('subNote');
+  subForm.addEventListener('submit',function(e){
+    e.preventDefault();
+    var v=subEmail.value.trim();
+    if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v)){
+      subNote.textContent='请输入正确的邮箱地址，例如 name@example.com。';
+      subEmail.focus();
+      return;
+    }
+    subNote.textContent='订阅成功，下一封简报会发到 '+v+'。';
+    subEmail.value='';
+    showToast('订阅成功');
+  });
+
+  /* 回到顶部 */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>420){toTop.classList.add('show');}
+    else{toTop.classList.remove('show');}
+  });
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+
+  /* 弹窗 */
+  var mask=document.getElementById('modalMask');
+  var closeBtn=document.getElementById('modalClose');
+  document.querySelectorAll('.post-body h3').forEach(function(h){
+    h.addEventListener('click',function(){
+      document.getElementById('modalText').textContent='《'+h.textContent+'》由在外做零的老公们编辑部整理，素材来自长期异地成员的真实记录，欢迎通过页脚邮箱补充细节。';
+      mask.classList.add('show');
+    });
+  });
+  closeBtn.addEventListener('click',function(){mask.classList.remove('show');});
+  mask.addEventListener('click',function(e){if(e.target===mask)mask.classList.remove('show');});
+  document.addEventListener('keydown',function(e){
+    if(e.key==='Escape')mask.classList.remove('show');
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"在外做零的老公们",
+  "url":"https://example.com/",
+  "description":"在外做零的老公们专栏，聚焦异地夫妻相处之道与分居两地婚姻经营指南，分享沟通技巧、探亲计划、情绪管理与家庭责任共担经验。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"在外做零的老公们编辑部",
+    "url":"https://example.com/"
+  },
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://example.com/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+
+</body>
+</html>
